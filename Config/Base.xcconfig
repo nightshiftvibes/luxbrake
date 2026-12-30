@@ -1,0 +1,8 @@
+// Shared build settings for the app target (versioned).
+// Personal values such as the signing team live in Local.xcconfig,
+// which is git-ignored. Copy Local.xcconfig.example to get started.
+
+LUXBRAKE_BUNDLE_ID = de.nightshiftvibes.luxbrake
+
+// Optional: a missing file is fine (simulator builds need no team).
+#include? "Local.xcconfig"

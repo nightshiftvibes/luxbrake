@@ -1,0 +1,2171 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@  ·  %lld stops" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@  ·  %lld Stufen"
+          }
+        }
+      }
+    },
+    "%@ (copy %@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (Kopie %@)"
+          }
+        }
+      }
+    },
+    "%@ (copy)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (Kopie)"
+          }
+        }
+      }
+    },
+    "%@ EV" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ EV"
+          }
+        }
+      }
+    },
+    "%lld already there" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld schon vorhanden"
+          }
+        }
+      }
+    },
+    "%lld filters are not in the backup, because their values are outside the limits." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Filter sind nicht in der Sicherung, weil ihre Werte außerhalb der Grenzen liegen."
+          }
+        }
+      }
+    },
+    "%lld filters could not be read." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Filter konnten nicht gelesen werden."
+          }
+        }
+      }
+    },
+    "%lld profiles are not in the backup, because they are damaged or too large." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Profile sind nicht in der Sicherung, weil sie beschädigt oder zu groß sind."
+          }
+        }
+      }
+    },
+    "%lld profiles could not be read." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Profile konnten nicht gelesen werden."
+          }
+        }
+      }
+    },
+    "%lld profiles need a newer version of the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Profile brauchen eine neuere Version der App."
+          }
+        }
+      }
+    },
+    "%lld profiles on this iPhone differ from the backup and stay as they are." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Profile auf diesem iPhone weichen von der Sicherung ab und bleiben, wie sie sind."
+          }
+        }
+      }
+    },
+    "%lld stops" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Blendenstufen"
+          }
+        }
+      }
+    },
+    "%lld will be added" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kommt dazu"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kommen dazu"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "1 filter could not be read." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Filter konnte nicht gelesen werden."
+          }
+        }
+      }
+    },
+    "1 filter is not in the backup, because its values are outside the limits." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Filter ist nicht in der Sicherung, weil seine Werte außerhalb der Grenzen liegen."
+          }
+        }
+      }
+    },
+    "1 profile could not be read." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Profil konnte nicht gelesen werden."
+          }
+        }
+      }
+    },
+    "1 profile is not in the backup, because it is damaged or too large." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Profil ist nicht in der Sicherung, weil es beschädigt oder zu groß ist."
+          }
+        }
+      }
+    },
+    "1 profile needs a newer version of the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Profil braucht eine neuere Version der App."
+          }
+        }
+      }
+    },
+    "1 profile on this iPhone differs from the backup and stays as it is." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Profil auf diesem iPhone weicht von der Sicherung ab und bleibt, wie es ist."
+          }
+        }
+      }
+    },
+    "A color profile starts above this limit. Remove the limit or choose a lower ISO." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Farbprofil beginnt über dieser Grenze. Entferne die Grenze oder wähle einen niedrigeren ISO-Wert."
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
+          }
+        }
+      }
+    },
+    "Add filter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter hinzufügen"
+          }
+        }
+      }
+    },
+    "Add your ND filters in the “Filters” tab, and the app picks from what you own." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leg im Tab „Filter“ deine ND-Filter an, dann wählt die App aus deinem Bestand."
+          }
+        }
+      }
+    },
+    "Adjustable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verstellbar"
+          }
+        }
+      }
+    },
+    "Angle" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Winkel"
+          }
+        }
+      }
+    },
+    "aperture" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blende"
+          }
+        }
+      }
+    },
+    "Aperture" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blende"
+          }
+        }
+      }
+    },
+    "App icon" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Icon"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Darstellung"
+          }
+        }
+      }
+    },
+    "At %@ fps: 1/%@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei %@ fps: 1/%@"
+          }
+        }
+      }
+    },
+    "At %@ fps: ISO up to %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei %@ fps: ISO bis %@"
+          }
+        }
+      }
+    },
+    "Backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sicherung"
+          }
+        }
+      }
+    },
+    "Backup restored" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sicherung wiederhergestellt"
+          }
+        }
+      }
+    },
+    "Barely visible difference – not worth buying for this." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaum sichtbarer Unterschied – Kauf lohnt sich dafür nicht."
+          }
+        }
+      }
+    },
+    "Before you fly" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bevor du losfliegst"
+          }
+        }
+      }
+    },
+    "Best case" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idealer Filter"
+          }
+        }
+      }
+    },
+    "Best case (exposure missed)" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestmöglicher Filter"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best case"
+          }
+        }
+      }
+    },
+    "Brand (optional)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marke (optional)"
+          }
+        }
+      }
+    },
+    "Bright, high-contrast look for full sun. You can also switch it with the sun icon in the “Meter” tab." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heller, kontrastreicher Look für pralle Sonne. Auch über das Sonnen-Symbol im Tab „Messen“ umschaltbar."
+          }
+        }
+      }
+    },
+    "Calibrate iPhone metering" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone-Messung kalibrieren"
+          }
+        }
+      }
+    },
+    "Camera (optional)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kamera (optional)"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Checking the file …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei wird geprüft …"
+          }
+        }
+      }
+    },
+    "Choose a range with at least one full stop, such as ISO 100, 200 or 400." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen Bereich mit mindestens einer vollen Blendenstufe, zum Beispiel ISO 100, 200 oder 400."
+          }
+        }
+      }
+    },
+    "Choose another value." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen anderen Wert."
+          }
+        }
+      }
+    },
+    "Choose at least one frame rate." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle mindestens eine Bildrate."
+          }
+        }
+      }
+    },
+    "Choose filter and settings before take-off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle Filter und Einstellungen vor dem Start."
+          }
+        }
+      }
+    },
+    "Choose filter and settings before take-off. Do not use the app while the drone is moving. To copy values from your flight app, let the drone hover safely first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle Filter und Einstellungen vor dem Start. Benutze die App nicht, während die Drohne sich bewegt. Um Werte aus deiner Flug-App zu übernehmen, lass die Drohne erst sicher schweben."
+          }
+        }
+      }
+    },
+    "Classic" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klassisch"
+          }
+        }
+      }
+    },
+    "Cloudy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewölkt"
+          }
+        }
+      }
+    },
+    "Color profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farbprofil"
+          }
+        }
+      }
+    },
+    "Compromise" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kompromiss"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        }
+      }
+    },
+    "Copy and adjust" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieren und anpassen"
+          }
+        }
+      }
+    },
+    "Correction" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korrektur"
+          }
+        }
+      }
+    },
+    "Correction %@ EV saved" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korrektur %@ EV gespeichert"
+          }
+        }
+      }
+    },
+    "Create backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sicherung erstellen"
+          }
+        }
+      }
+    },
+    "Created" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellt"
+          }
+        }
+      }
+    },
+    "Delete profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil löschen"
+          }
+        }
+      }
+    },
+    "Delete this profile?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Profil löschen?"
+          }
+        }
+      }
+    },
+    "Difference from drone: %@ EV" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abweichung zur Drohne: %@ EV"
+          }
+        }
+      }
+    },
+    "Discard" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwerfen"
+          }
+        }
+      }
+    },
+    "Discard changes?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Änderungen verwerfen?"
+          }
+        }
+      }
+    },
+    "Do not use the app while the drone is moving. To read values, let it hover safely first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutze die App nicht, während die Drohne sich bewegt. Zum Ablesen von Werten lass sie erst sicher schweben."
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig"
+          }
+        }
+      }
+    },
+    "Drone" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drohne"
+          }
+        }
+      }
+    },
+    "Dusk" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dämmerung"
+          }
+        }
+      }
+    },
+    "Easiest way: measure the scene with the iPhone, then in the “Meter” tab under “Drone”, enter the values from DJI Fly and tap “Match iPhone”. Here you can fine-tune the value by hand." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Am einfachsten: Szene mit dem iPhone messen, dann im Tab „Messen“ unter „Drohne“ die Werte aus DJI Fly eintragen und „iPhone abgleichen“ tippen. Hier kannst du den Wert von Hand nachstellen."
+          }
+        }
+      }
+    },
+    "Easiest way: measure the scene with the iPhone, then in the “Meter” tab under “Drone”, enter the values from your flight app and tap “Match iPhone”. Here you can fine-tune the value by hand." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Am einfachsten: Szene mit dem iPhone messen, dann im Tab „Messen“ unter „Drohne“ die Werte aus deiner Flug-App eintragen und „iPhone abgleichen“ tippen. Hier kannst du den Wert von Hand nachstellen."
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil bearbeiten"
+          }
+        }
+      }
+    },
+    "Enter a name with 1 to 40 characters." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib einen Namen mit 1 bis 40 Zeichen ein."
+          }
+        }
+      }
+    },
+    "Enter a number from 0.5 to 64." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib eine Zahl von 0,5 bis 64 ein."
+          }
+        }
+      }
+    },
+    "Enter the values from your flight app" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werte aus der Flug-App eintragen"
+          }
+        }
+      }
+    },
+    "EV %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EV %@"
+          }
+        }
+      }
+    },
+    "Every line of code is open and honest." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jede Zeile Code ist offen und ehrlich."
+          }
+        }
+      }
+    },
+    "Everything in this backup is already there" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles aus dieser Sicherung ist schon da"
+          }
+        }
+      }
+    },
+    "Export and backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export und Sicherung"
+          }
+        }
+      }
+    },
+    "f/%@ (fixed)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "f/%@ (fix)"
+          }
+        }
+      }
+    },
+    "Fastest shutter speed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kürzeste Verschlusszeit"
+          }
+        }
+      }
+    },
+    "Filter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter"
+          }
+        }
+      }
+    },
+    "Filter mounted" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter montiert"
+          }
+        }
+      }
+    },
+    "Filters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter"
+          }
+        }
+      }
+    },
+    "Filters added" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter hinzugefügt"
+          }
+        }
+      }
+    },
+    "Filters already there" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter schon vorhanden"
+          }
+        }
+      }
+    },
+    "Fixed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fest"
+          }
+        }
+      }
+    },
+    "Frame rate" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildrate"
+          }
+        }
+      }
+    },
+    "frame rates" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildraten"
+          }
+        }
+      }
+    },
+    "Frame rates" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildraten"
+          }
+        }
+      }
+    },
+    "From" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von"
+          }
+        }
+      }
+    },
+    "From your filters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus deinem Bestand"
+          }
+        }
+      }
+    },
+    "Golden hour" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goldene Stunde"
+          }
+        }
+      }
+    },
+    "Good fit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passt"
+          }
+        }
+      }
+    },
+    "held" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "gehalten"
+          }
+        }
+      }
+    },
+    "Highest ISO" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Höchster ISO-Wert"
+          }
+        }
+      }
+    },
+    "Hold" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halten"
+          }
+        }
+      }
+    },
+    "Hover, camera on the subject" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drohne schwebt, Kamera aufs Motiv"
+          }
+        }
+      }
+    },
+    "Ideal" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ideal"
+          }
+        }
+      }
+    },
+    "Ideal:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ideal:"
+          }
+        }
+      }
+    },
+    "Image %@ EV too bright – use a stronger filter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild %@ EV zu hell – stärkeren Filter nutzen."
+          }
+        }
+      }
+    },
+    "Image %@ EV too dark – not enough light." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild %@ EV zu dunkel – zu wenig Licht."
+          }
+        }
+      }
+    },
+    "Image %@ EV too dark – use a weaker filter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild %@ EV zu dunkel – schwächeren Filter nutzen."
+          }
+        }
+      }
+    },
+    "ISO" : {
+      "shouldTranslate" : false
+    },
+    "ISO %@ → visible noise possible." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO %@ → sichtbares Rauschen möglich."
+          }
+        }
+      }
+    },
+    "ISO in 1/3 stops" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO in Drittelstufen"
+          }
+        }
+      }
+    },
+    "ISO range" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO-Bereich"
+          }
+        }
+      }
+    },
+    "ISO steps" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO-Stufen"
+          }
+        }
+      }
+    },
+    "Keep editing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter bearbeiten"
+          }
+        }
+      }
+    },
+    "Last iPhone reading: EV %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone maß zuletzt EV %@"
+          }
+        }
+      }
+    },
+    "Legal" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechtliches"
+          }
+        }
+      }
+    },
+    "Lowest ISO" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niedrigster ISO-Wert"
+          }
+        }
+      }
+    },
+    "Luxbrake" : {
+      "shouldTranslate" : false
+    },
+    "Match iPhone" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone abgleichen"
+          }
+        }
+      }
+    },
+    "Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Messen"
+          }
+        }
+      }
+    },
+    "Model" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell"
+          }
+        }
+      }
+    },
+    "More than 3 EV off – did you measure the same scene?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über 3 EV Abweichung – dieselbe Szene gemessen?"
+          }
+        }
+      }
+    },
+    "My drones" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meine Drohnen"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "New" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu"
+          }
+        }
+      }
+    },
+    "New profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Profil"
+          }
+        }
+      }
+    },
+    "Next, iOS asks for camera access. Luxbrake only uses it to measure brightness and saves no images. Without the camera, use “Drone” or “Scene”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als Nächstes fragt iOS nach der Kamera. Luxbrake misst damit nur die Helligkeit und speichert keine Bilder. Ohne Kamera nutzt du „Drohne“ oder „Szene“."
+          }
+        }
+      }
+    },
+    "No account, no tracking, no ads." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Konto, kein Tracking, keine Werbung."
+          }
+        }
+      }
+    },
+    "No camera access. Allow it in iOS Settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Kamerazugriff. In den iOS-Einstellungen erlauben."
+          }
+        }
+      }
+    },
+    "No camera available – in the Simulator, use “Drone” or “Scene”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Kamera verfügbar – im Simulator bitte „Drohne“ oder „Szene“ nutzen."
+          }
+        }
+      }
+    },
+    "No filter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Filter"
+          }
+        }
+      }
+    },
+    "No filter needed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Filter nötig"
+          }
+        }
+      }
+    },
+    "No filters yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Filter."
+          }
+        }
+      }
+    },
+    "No Google, no Meta, no data brokers." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Google, kein Meta, keine Datenhändler."
+          }
+        }
+      }
+    },
+    "No settings possible for this profile." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit diesem Profil sind keine Einstellungen möglich."
+          }
+        }
+      }
+    },
+    "None of your filters fits this light." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keiner deiner Filter passt zu diesem Licht."
+          }
+        }
+      }
+    },
+    "Not affiliated with, or endorsed by, DJI." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unabhängige App. Sie stammt nicht von DJI und wird nicht von DJI unterstützt."
+          }
+        }
+      }
+    },
+    "Not verified yet: %@. Compare them with DJI Fly." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nicht geprüft: %@. Vergleiche sie mit DJI Fly."
+          }
+        }
+      }
+    },
+    "Nothing to add from this backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus dieser Sicherung kommt nichts dazu"
+          }
+        }
+      }
+    },
+    "Off: the app only suggests ISO 100, 200, 400 … and makes up the rest with the shutter. Turn on if DJI Fly also offers values like ISO 125 or 160 in manual mode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus: Die App schlägt nur ISO 100, 200, 400 … vor und gleicht den Rest über die Verschlusszeit aus. Einschalten, wenn DJI Fly im manuellen Modus auch Werte wie ISO 125 oder 160 anbietet."
+          }
+        }
+      }
+    },
+    "Off: the app only suggests ISO 100, 200, 400 … and makes up the rest with the shutter. Turn on if your flight app also offers values like ISO 125 or 160 in manual mode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus: Die App schlägt nur ISO 100, 200, 400 … vor und gleicht den Rest über die Verschlusszeit aus. Einschalten, wenn deine Flug-App im manuellen Modus auch Werte wie ISO 125 oder 160 anbietet."
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "One file, for example for a new iPhone, with your own drone profiles and their names, your filters with their brands and the date each was added, your settings, and the time of the backup. The calibration is not in it, because it belongs to this iPhone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Datei, zum Beispiel für ein neues iPhone, mit deinen eigenen Drohnenprofilen und ihren Namen, deinen Filtern mit ihren Marken und dem Datum, an dem du sie hinzugefügt hast, deinen Einstellungen und dem Zeitpunkt der Sicherung. Die Kalibrierung ist nicht dabei, weil sie zu diesem iPhone gehört."
+          }
+        }
+      }
+    },
+    "Overcast" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stark bewölkt"
+          }
+        }
+      }
+    },
+    "Own profile, based on %@. Compare the values with your flight app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Profil, Vorlage: %@. Vergleiche die Werte mit deiner Flug-App."
+          }
+        }
+      }
+    },
+    "Own profile. Compare the values with your flight app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Profil. Vergleiche die Werte mit deiner Flug-App."
+          }
+        }
+      }
+    },
+    "Own profiles" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene Profile"
+          }
+        }
+      }
+    },
+    "Partly cloudy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leicht bewölkt"
+          }
+        }
+      }
+    },
+    "Point at the scene · tap = spot metering" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf die Szene richten · Tippen = Spotmessung"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutz"
+          }
+        }
+      }
+    },
+    "Privacy policy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutzerklärung"
+          }
+        }
+      }
+    },
+    "Profiles added" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile hinzugefügt"
+          }
+        }
+      }
+    },
+    "Profiles already there" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile schon vorhanden"
+          }
+        }
+      }
+    },
+    "Recording" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme"
+          }
+        }
+      }
+    },
+    "Release" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösen"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen"
+          }
+        }
+      }
+    },
+    "Remove %lld filters?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Filter entfernen?"
+          }
+        }
+      }
+    },
+    "Remove 1 filter?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Filter entfernen?"
+          }
+        }
+      }
+    },
+    "Remove ISO limit at %@ fps" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO-Grenze bei %@ fps entfernen"
+          }
+        }
+      }
+    },
+    "Reset" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurücksetzen"
+          }
+        }
+      }
+    },
+    "Restore" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederherstellen"
+          }
+        }
+      }
+    },
+    "Restore backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sicherung wiederherstellen"
+          }
+        }
+      }
+    },
+    "Restore this backup?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Sicherung wiederherstellen?"
+          }
+        }
+      }
+    },
+    "Restoring only adds what is missing. Profiles and filters on this iPhone are kept." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Wiederherstellen kommt nur dazu, was fehlt. Profile und Filter auf diesem iPhone bleiben."
+          }
+        }
+      }
+    },
+    "Safety and limits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sicherheit und Grenzen"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichern"
+          }
+        }
+      }
+    },
+    "Scene" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szene"
+          }
+        }
+      }
+    },
+    "Set ISO and shutter to Auto" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO und Verschluss auf Auto"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        }
+      }
+    },
+    "Shooting settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahmeeinstellungen"
+          }
+        }
+      }
+    },
+    "Shutter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschluss"
+          }
+        }
+      }
+    },
+    "Shutter %@ stops faster than 180° → less motion blur, movement looks choppier." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschluss %@ Blendenstufen schneller als 180° → weniger Bewegungsunschärfe, Bewegungen wirken abgehackter."
+          }
+        }
+      }
+    },
+    "Shutter slower than 180° → more motion blur." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschluss langsamer als 180° → mehr Bewegungsunschärfe."
+          }
+        }
+      }
+    },
+    "shutter speeds" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschlusszeiten"
+          }
+        }
+      }
+    },
+    "Snow / beach, sun" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnee / Strand, Sonne"
+          }
+        }
+      }
+    },
+    "Source" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelle"
+          }
+        }
+      }
+    },
+    "Strength" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stärke"
+          }
+        }
+      }
+    },
+    "Sun mode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonnenmodus"
+          }
+        }
+      }
+    },
+    "Sunny" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonnig"
+          }
+        }
+      }
+    },
+    "Sunset" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonnenuntergang"
+          }
+        }
+      }
+    },
+    "Support" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Support"
+          }
+        }
+      }
+    },
+    "Swipe left to delete." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum Löschen nach links wischen."
+          }
+        }
+      }
+    },
+    "Tap to add, tap again to remove. For brand or ND/PL, use “+” at the top right." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antippen fügt hinzu, nochmal antippen entfernt. Für Marke oder ND/PL oben rechts „+“."
+          }
+        }
+      }
+    },
+    "The app uses no third-party libraries." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App nutzt keine fremden Bibliotheken."
+          }
+        }
+      }
+    },
+    "The backup could not be created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sicherung konnte nicht erstellt werden."
+          }
+        }
+      }
+    },
+    "The backup could not be created. Is there enough free storage?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sicherung konnte nicht erstellt werden. Ist genug Speicher frei?"
+          }
+        }
+      }
+    },
+    "The backup could not be restored. Nothing was changed. Is there enough free storage?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sicherung konnte nicht wiederhergestellt werden. Es wurde nichts geändert. Ist genug Speicher frei?"
+          }
+        }
+      }
+    },
+    "The backup did not pass the check after writing and was removed. Please try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sicherung hat die Prüfung nach dem Schreiben nicht bestanden und wurde entfernt. Bitte versuche es noch einmal."
+          }
+        }
+      }
+    },
+    "The backup is damaged or incomplete. Nothing was changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sicherung ist beschädigt oder unvollständig. Es wurde nichts geändert."
+          }
+        }
+      }
+    },
+    "The backup is too large. Nothing was changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sicherung ist zu groß. Es wurde nichts geändert."
+          }
+        }
+      }
+    },
+    "The backup would be too large. It was not created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sicherung wäre zu groß. Sie wurde nicht erstellt."
+          }
+        }
+      }
+    },
+    "The camera is only used to measure brightness. No images are saved." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Kamera wird nur zur Helligkeitsmessung genutzt. Es werden keine Bilder gespeichert."
+          }
+        }
+      }
+    },
+    "The camera values of the built-in drones come from public manufacturer data and, for the DJI Mini 5 Pro, also from readings in DJI Fly. The rest are assumptions, marked “Not verified yet”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Kamerawerte der eingebauten Drohnen stammen aus öffentlichen Herstellerangaben und bei der DJI Mini 5 Pro zusätzlich aus Werten, die in DJI Fly abgelesen wurden. Der Rest sind Annahmen und als „Noch nicht geprüft“ markiert."
+          }
+        }
+      }
+    },
+    "The file could not be read. Nothing was changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei konnte nicht gelesen werden. Es wurde nichts geändert."
+          }
+        }
+      }
+    },
+    "The filters could not be saved." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Filter konnten nicht gespeichert werden."
+          }
+        }
+      }
+    },
+    "The lowest ISO is above the highest ISO." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der niedrigste ISO-Wert liegt über dem höchsten."
+          }
+        }
+      }
+    },
+    "The name Luxbrake and the app icons are not part of the open license. All rights reserved." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Name Luxbrake und die App-Icons gehören nicht zur offenen Lizenz. Alle Rechte vorbehalten."
+          }
+        }
+      }
+    },
+    "The profile could not be deleted." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Profil konnte nicht gelöscht werden."
+          }
+        }
+      }
+    },
+    "The profile could not be saved." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Profil konnte nicht gespeichert werden."
+          }
+        }
+      }
+    },
+    "The settings on this iPhone were not changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Einstellungen auf diesem iPhone wurden nicht geändert."
+          }
+        }
+      }
+    },
+    "The settings were taken from the backup, too." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auch die Einstellungen wurden aus der Sicherung übernommen."
+          }
+        }
+      }
+    },
+    "The values are recommendations. Check the exposure in your flight app before you record, and measure again when the light changes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Werte sind Empfehlungen. Prüfe die Belichtung vor der Aufnahme in deiner Flug-App und miss neu, wenn sich das Licht ändert."
+          }
+        }
+      }
+    },
+    "The values are recommendations. Check the exposure in your flight app before you record." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Werte sind Empfehlungen. Prüfe die Belichtung in deiner Flug-App, bevor du aufnimmst."
+          }
+        }
+      }
+    },
+    "There are no own profiles and filters on this iPhone yet, so the settings are taken from the backup, too." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf diesem iPhone gibt es noch keine eigenen Profile und Filter. Deshalb werden auch die Einstellungen aus der Sicherung übernommen."
+          }
+        }
+      }
+    },
+    "This backup was made by a newer version of the app. Please update the app first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Sicherung stammt aus einer neueren Version der App. Bitte aktualisiere zuerst die App."
+          }
+        }
+      }
+    },
+    "This file is not a Luxbrake backup." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Datei ist keine Luxbrake-Sicherung."
+          }
+        }
+      }
+    },
+    "To" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bis"
+          }
+        }
+      }
+    },
+    "To match, first measure the same scene with the iPhone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für den Abgleich zuerst dieselbe Szene mit dem iPhone messen."
+          }
+        }
+      }
+    },
+    "Too slow for %@ fps. Choose a faster shutter speed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu lang für %@ fps. Wähle eine kürzere Verschlusszeit."
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannt"
+          }
+        }
+      }
+    },
+    "Values marked “Not verified yet” in the settings may differ from those of your drone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werte, die in den Einstellungen als „Noch nicht geprüft“ markiert sind, können von denen deiner Drohne abweichen."
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
+          }
+        }
+      }
+    },
+    "What do you own?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was besitzt du?"
+          }
+        }
+      }
+    },
+    "White balance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weißabgleich"
+          }
+        }
+      }
+    },
+    "With polarizer (ND/PL)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit Polfilter (ND/PL)"
+          }
+        }
+      }
+    },
+    "Your data stays on your device unless you choose to send it somewhere." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Daten bleiben auf deinem Gerät, außer du schickst sie selbst woanders hin."
+          }
+        }
+      }
+    },
+    "Your existing profiles and filters stay unchanged." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine vorhandenen Profile und Filter bleiben unverändert."
+          }
+        }
+      }
+    },
+    "Your filter is %lld stops too strong." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Filter ist %lld Blendenstufen zu stark."
+          }
+        }
+      }
+    },
+    "Your filter is %lld stops too weak." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deinem Filter fehlen %lld Blendenstufen."
+          }
+        }
+      }
+    },
+    "Your filter is 1 stop too strong." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Filter ist 1 Blendenstufe zu stark."
+          }
+        }
+      }
+    },
+    "Your filter is 1 stop too weak." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deinem Filter fehlt 1 Blendenstufe."
+          }
+        }
+      }
+    },
+    "Your filters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Bestand"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

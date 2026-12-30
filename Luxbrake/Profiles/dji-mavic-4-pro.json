@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "dji-mavic-4-pro",
+  "name": "DJI Mavic 4 Pro",
+  "basedOn": null,
+  "video": {
+    "aperture": { "values": [2, 2.2, 2.5, 2.8, 3.2, 3.5, 4, 4.5, 5, 5.6, 6.3, 7.1, 8, 9, 10, 11], "source": "assumed" },
+    "isoManualSteps": { "value": "full", "source": "assumed" },
+    "colorProfiles": [
+      { "id": "normal", "name": "Normal", "kind": "standard", "isoMin": 100, "isoMax": 12800, "source": "official" },
+      { "id": "hlg", "name": "HLG", "kind": "hdr", "isoMin": 100, "isoMax": 6400, "source": "official" },
+      { "id": "dlogm", "name": "D-Log M", "kind": "log", "isoMin": 100, "isoMax": 6400, "source": "official" },
+      { "id": "dlog", "name": "D-Log", "kind": "log", "isoMin": 400, "isoMax": 6400, "source": "official" }
+    ],
+    "shutters": { "values": [8000, 6400, 5000, 4000, 3200, 2500, 2000, 1600, 1250, 1000, 800, 640, 500, 400, 320, 240, 200, 160, 120, 100, 80, 60, 50, 40, 30, 25], "source": "assumed" },
+    "frameRates": [
+      { "fps": 24, "source": "official" },
+      { "fps": 25, "source": "official" },
+      { "fps": 30, "source": "official" },
+      { "fps": 48, "source": "official" },
+      { "fps": 50, "source": "official" },
+      { "fps": 60, "source": "official" },
+      { "fps": 120, "isoMaxOverride": 3200, "source": "official" }
+    ],
+    "ndSetStops": { "values": [3, 4, 5, 6], "source": "official" }
+  }
+}

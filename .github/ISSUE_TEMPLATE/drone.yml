@@ -1,0 +1,38 @@
+name: Add or correct a drone
+description: Your drone is missing, or one of its camera values is wrong
+labels: [drone profile]
+body:
+  - type: markdown
+    attributes:
+      value: "**Please do not post locations or other personal data:** crop screenshots of the flight app to the camera values (no map, no home point, no live picture), and leave out serial numbers and backup files. Issues are public."
+  - type: input
+    id: drone
+    attributes: { label: Drone model, placeholder: DJI Mini 5 Pro }
+    validations: { required: true }
+  - type: input
+    id: iphone
+    attributes: { label: iPhone model, placeholder: iPhone 15 }
+    validations: { required: true }
+  - type: input
+    id: ios
+    attributes: { label: iOS version, placeholder: "26.1" }
+    validations: { required: true }
+  - type: textarea
+    id: values
+    attributes:
+      label: Which values are missing or wrong?
+      description: "Main camera, video only: aperture, ISO range per color profile, frame rates, fastest and slowest shutter per frame rate"
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes:
+      label: Where do the values come from?
+      description: "A link to the maker's page, or the app in which you read them, with frame rate and color profile"
+    validations: { required: true }
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Before you send
+      options:
+        - label: There is no location, serial number, backup file or other personal data in this issue, also not in the pictures.
+          required: true

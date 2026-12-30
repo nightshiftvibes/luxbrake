@@ -1,0 +1,15 @@
+name: Idea
+description: Something the app could do, or do better
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: "**Please do not post locations or other personal data.** Issues are public."
+  - type: textarea
+    id: what
+    attributes: { label: "What should the app do?" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: "Why?", description: "In which situation would it help you?" }
+    validations: { required: true }

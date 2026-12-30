@@ -1,0 +1,39 @@
+name: Something does not work
+description: A recommendation looks wrong, the metering is off, the app stopped
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Please do not post locations or other personal data:** no place names, no map or live-view screenshots, no original photos (they can contain the location), no backup files, no serial numbers. Issues are public."
+  - type: input
+    id: app
+    attributes: { label: Luxbrake version, description: "Settings > About > Version", placeholder: "1.0 (1)" }
+    validations: { required: true }
+  - type: input
+    id: iphone
+    attributes: { label: iPhone model, placeholder: iPhone 15 }
+    validations: { required: true }
+  - type: input
+    id: ios
+    attributes: { label: iOS version, placeholder: "26.1" }
+    validations: { required: true }
+  - type: input
+    id: drone
+    attributes: { label: Drone model, description: "The model chosen in the app; say so if it is your own profile", placeholder: DJI Mini 5 Pro }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "What happened, and what did you expect?" }
+    validations: { required: true }
+  - type: textarea
+    id: values
+    attributes:
+      label: Values, if a recommendation is wrong
+      description: "Light value (EV) and its source (iPhone, Drone or Scene), frame rate, color profile, your filters, and what the app recommended"
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Before you send
+      options:
+        - label: There is no location, backup file or other personal data in this issue, also not in the pictures.
+          required: true

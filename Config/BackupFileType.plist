@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Only the backup file type, the look of the launch and the encryption answer; Xcode generates the rest of the Info.plist. -->
+<plist version="1.0">
+<dict>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>de.nightshiftvibes.luxbrake.backup</string>
+			<key>UTTypeDescription</key>
+			<string>Luxbrake Backup</string>
+			<key>UTTypeIconFiles</key>
+			<array>
+				<string>BackupIcon64.png</string>
+				<string>BackupIcon320.png</string>
+			</array>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>luxbrake</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Luxbrake Backup</string>
+			<key>CFBundleTypeIconFiles</key>
+			<array>
+				<string>BackupIcon64.png</string>
+				<string>BackupIcon320.png</string>
+			</array>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>de.nightshiftvibes.luxbrake.backup</string>
+			</array>
+		</dict>
+	</array>
+	<!-- The start is dark. The app sets its own style on the window as soon as there is one. -->
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<!-- The only cryptography is a SHA-256 checksum in Backup.swift; nothing is encrypted. -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+</dict>
+</plist>

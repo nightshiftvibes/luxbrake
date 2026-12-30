@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "dji-air-3",
+  "name": "DJI Air 3",
+  "basedOn": null,
+  "video": {
+    "aperture": { "values": [1.7], "source": "official" },
+    "isoManualSteps": { "value": "full", "source": "assumed" },
+    "colorProfiles": [
+      { "id": "normal", "name": "Normal", "kind": "standard", "isoMin": 100, "isoMax": 6400, "source": "official" },
+      { "id": "hlg", "name": "HLG", "kind": "hdr", "isoMin": 100, "isoMax": 1600, "source": "official" },
+      { "id": "dlogm", "name": "D-Log M", "kind": "log", "isoMin": 100, "isoMax": 1600, "source": "official" }
+    ],
+    "shutters": { "values": [8000, 6400, 5000, 4000, 3200, 2500, 2000, 1600, 1250, 1000, 800, 640, 500, 400, 320, 240, 200, 160, 120, 100, 80, 60, 50, 40, 30, 25], "source": "assumed" },
+    "frameRates": [
+      { "fps": 24, "source": "official" },
+      { "fps": 25, "source": "official" },
+      { "fps": 30, "source": "official" },
+      { "fps": 48, "source": "official" },
+      { "fps": 50, "source": "official" },
+      { "fps": 60, "source": "official" },
+      { "fps": 100, "source": "official" }
+    ],
+    "ndSetStops": { "values": [3, 4, 5, 6], "source": "official" }
+  }
+}

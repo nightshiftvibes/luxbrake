@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "3F2504E0-4F89-41D3-9A0C-0305E82C3301",
+  "name": "Fixture variable-aperture camera",
+  "basedOn": "fixture-builtin",
+  "video": {
+    "aperture": { "values": [2.8, 3.5, 4, 5.6, 8, 11], "source": "user" },
+    "isoManualSteps": { "value": "third", "source": "secondary" },
+    "colorProfiles": [
+      { "id": "normal", "name": "Normal", "kind": "standard", "isoMin": 100, "isoMax": 6400, "source": "official" },
+      { "id": "dlog",   "name": "D-Log",  "kind": "log",      "isoMin": 400, "isoMax": 1600, "source": "assumed" }
+    ],
+    "shutters": { "values": [8000, 4000, 2000, 1000, 500, 250, 125, 60, 30], "source": "official" },
+    "frameRates": [
+      { "fps": 30, "source": "official" },
+      { "fps": 60, "fastestShutter": 16000, "isoMaxOverride": 3200, "source": "field" },
+      { "fps": 120, "shutters": { "values": [10000, 5000, 1000, 240, 120], "source": "user" }, "source": "user" }
+    ],
+    "ndSetStops": { "values": [], "source": "official" }
+  }
+}

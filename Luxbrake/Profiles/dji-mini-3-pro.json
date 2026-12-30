@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "dji-mini-3-pro",
+  "name": "DJI Mini 3 Pro",
+  "basedOn": null,
+  "video": {
+    "aperture": { "values": [1.7], "source": "official" },
+    "isoManualSteps": { "value": "full", "source": "assumed" },
+    "colorProfiles": [
+      { "id": "normal", "name": "Normal", "kind": "standard", "isoMin": 100, "isoMax": 6400, "source": "official" },
+      { "id": "dcinelike", "name": "D-Cinelike", "kind": "flat", "isoMin": 100, "isoMax": 6400, "source": "assumed" }
+    ],
+    "shutters": { "values": [8000, 6400, 5000, 4000, 3200, 2500, 2000, 1600, 1250, 1000, 800, 640, 500, 400, 320, 240, 200, 160, 120, 100, 80, 60, 50, 40, 30, 25], "source": "assumed" },
+    "frameRates": [
+      { "fps": 24, "source": "official" },
+      { "fps": 25, "source": "official" },
+      { "fps": 30, "source": "official" },
+      { "fps": 48, "source": "official" },
+      { "fps": 50, "source": "official" },
+      { "fps": 60, "source": "official" },
+      { "fps": 120, "source": "official" }
+    ],
+    "ndSetStops": { "values": [4, 6, 8], "source": "official" }
+  }
+}

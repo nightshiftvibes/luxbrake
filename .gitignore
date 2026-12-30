@@ -1,0 +1,25 @@
+xcuserdata/
+DerivedData/
+.DS_Store
+build/
+Config/Local.xcconfig
+.build/
+*.xcarchive
+*.xcresult
+*.ipa
+*.dSYM
+
+# Signing files and secrets
+*.mobileprovision
+*.p12
+*.p8
+*.cer
+.env
+.env.*
+
+# Backups hold personal settings; the test file is invented.
+*.luxbrake
+!LuxbrakeTests/Fixtures/backup-v1.luxbrake
+
+# Local files of coding tools
+.claude/

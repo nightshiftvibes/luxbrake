@@ -1,0 +1,32 @@
+# The maintainer reviews everything. The lines below name what must never change without that
+# review, also if the first line is relaxed one day.
+*                                       @nightshiftvibes
+
+# Camera, privacy and signing
+/Luxbrake/Core/LightMeter.swift         @nightshiftvibes
+/Luxbrake/PrivacyInfo.xcprivacy         @nightshiftvibes
+/Luxbrake/InfoPlist.xcstrings           @nightshiftvibes
+/Luxbrake.xcodeproj/                    @nightshiftvibes
+/Config/                                @nightshiftvibes
+/PRIVACY.md                             @nightshiftvibes
+
+# File formats people already have on their phones
+/Luxbrake/Core/Backup.swift             @nightshiftvibes
+/Luxbrake/Core/BackupFiles.swift        @nightshiftvibes
+/Luxbrake/Core/DroneProfile.swift       @nightshiftvibes
+/LuxbrakeTests/Fixtures/                @nightshiftvibes
+
+# Look, name and icons
+/DESIGN.md                              @nightshiftvibes
+/ICONS-LICENSE.md                       @nightshiftvibes
+/Luxbrake/UI/Theme.swift                @nightshiftvibes
+/Luxbrake/UI/LaunchIntro.swift          @nightshiftvibes
+/Luxbrake/UI/SafetyHint.swift           @nightshiftvibes
+/Luxbrake/Assets.xcassets/              @nightshiftvibes
+/Luxbrake/BackupIcon64.png              @nightshiftvibes
+/Luxbrake/BackupIcon320.png             @nightshiftvibes
+
+# How the repository is run
+/.github/                               @nightshiftvibes
+/scripts/                               @nightshiftvibes
+/LICENSE                                @nightshiftvibes
