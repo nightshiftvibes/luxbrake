@@ -2,6 +2,8 @@
 
 An iPhone app that recommends an ND filter, a shutter speed and an ISO for filming with a camera drone.
 
+**[Get Luxbrake on the App Store](https://apps.apple.com/app/id6850844095)** (free, iPhone only)
+
 ## Features
 
 - **Find the light value.** Measure the scene with the iPhone's back camera, let the drone hover with ISO and shutter on Auto and enter the values it shows, or pick a scene such as "Sunny" or "Golden hour".

@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { fetch-depth: 0, persist-credentials: false }
       - name: Every commit is signed off (DCO)
         env:
@@ -28,10 +28,12 @@ jobs:
           done
           exit $bad
   test:
-    runs-on: macos-latest
-    timeout-minutes: 45
+    # Intel: GitHub has too few free Macs with Apple chips. Xcode 26 with the
+    # iOS 26 SDK is the oldest the README names.
+    runs-on: macos-26-intel
+    timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
       - name: No private data
         run: /usr/bin/python3 -I scripts/check_public.py .
