@@ -1,12 +1,14 @@
 name: CI
 on:
   pull_request:
+    branches: [main]
   push:
     branches: [main]
 permissions:
   contents: read
 concurrency:
-  group: ci-${{ github.ref }}
+  # Every push to main counts on its own; in a pull request the newest replaces the older.
+  group: ci-${{ github.event_name == 'push' && github.sha || github.ref }}
   cancel-in-progress: true
 jobs:
   sign-off:
@@ -27,7 +29,39 @@ jobs:
             git show -s --format=%B "$c" | grep -q '^Signed-off-by: .* <.*@.*>$' || { echo "No sign-off: $c"; bad=1; }
           done
           exit $bad
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      full: ${{ steps.changes.outputs.full }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - name: No private data
+        run: /usr/bin/python3 -I scripts/check_public.py .
+      - name: Does the change need the full test?
+        id: changes
+        env:
+          # A pull request is checked out merged into its base, the first parent.
+          BASE: ${{ github.event_name == 'push' && github.event.before || 'HEAD^1' }}
+        run: |
+          # Only the texts listed here go without it; everything else, and any doubt, gets it.
+          full=false
+          files=$(git diff --name-only --no-renames "$BASE" HEAD) && [ -n "$files" ] || full=true
+          while IFS= read -r f; do
+            case "$f" in
+              .github/ISSUE_TEMPLATE/*|.github/pull_request_template.md|.github/CODEOWNERS|LICENSE) ;;
+              */*) full=true ;;
+              *.md) ;;
+              *) full=true ;;
+            esac
+          done <<< "$files"
+          echo "Full test: $full"
+          echo "full=$full" >> "$GITHUB_OUTPUT"
   test:
+    # Skipped for texts only; GitHub counts a skipped job as passed.
+    needs: quick
+    if: needs.quick.outputs.full != 'false'
     # Intel: GitHub has too few free Macs with Apple chips. Xcode 26 with the
     # iOS 26 SDK is the oldest the README names.
     runs-on: macos-26-intel
@@ -35,7 +69,5 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
-      - name: No private data
-        run: /usr/bin/python3 -I scripts/check_public.py .
       - name: Build, tests and text checks
         run: scripts/check.sh
