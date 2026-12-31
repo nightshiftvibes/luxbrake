@@ -60,7 +60,10 @@ final class LightSmoothingTests: XCTestCase {
     /// Two minutes of light that comes and goes a little, from every starting point.
     func testASlowWobbleDoesNotMoveTheValue() {
         func sine(_ height: Double, period: Double, shift: Double) -> [Double] {
-            (0..<600).map { 13 + height * sin(2 * .pi * (Double($0) * 0.2 / period + shift)) }
+            (0..<600).map { (reading: Int) -> Double in
+                let turns: Double = Double(reading) * 0.2 / period + shift
+                return 13 + height * sin(2 * Double.pi * turns)
+            }
         }
         for shift in 0..<20 {
             for (height, period) in [(0.12, 6.0), (0.14, 10.0)] {
@@ -71,7 +74,9 @@ final class LightSmoothingTests: XCTestCase {
         }
         for shift in 0..<30 {
             var smoothing = LightSmoothing()
-            let shown = feed(&smoothing, (0..<600).map { ($0 + shift) / 15 % 2 == 0 ? 13 : 13.2 })
+            let shown = feed(&smoothing, (0..<600).map { (reading: Int) -> Double in
+                (reading + shift) / 15 % 2 == 0 ? 13 : 13.2
+            })
             XCTAssertLessThanOrEqual(changes(shown), 2, "two levels, shift \(shift)")
         }
     }
